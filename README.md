@@ -1,7 +1,5 @@
 # 360 Derece Hakikat Araştırma ve Karar Motoru V5.3 — İkili Mod Sistemi
 
-**Yazar:** Manus AI | **Tarih:** 10 Mayıs 2026 | **Sürüm:** 5.3
-
 ---
 
 ## Epistemolojik Dürüstlük Beyanı
